@@ -17,7 +17,7 @@ config.json
 console.json
 *.json.bak
 *-Stage.json
-*-Prod.json
+*-Production.json
 
 # Test output
 junit.xml
